@@ -1,0 +1,20 @@
+{
+  "username": "Chandradeep05",
+  "featured_repositories": [
+    {
+      "name": "arth",
+      "fallback_description": "AI-powered financial intelligence platform."
+    },
+    {
+      "name": "astra-os",
+      "fallback_description": "Local-first personal AI assistant."
+    },
+    {
+      "name": "astra-graph",
+      "fallback_description": "Graph-based knowledge and context exploration."
+    }
+  ],
+  "recent_repositories_limit": 5,
+  "recent_events_limit": 6,
+  "language_repositories_limit": 15
+}
